@@ -1,7 +1,6 @@
-- 👋 Hi, I’m Nicole!
+- 👀 Hi, I’m Nicole!
 - 💻 B.E. Computer Engineering (Concentration in Network Security)
 - 💼 Software Engineering - DevOps Engineer @ Disney
-- 🌱 I'm focused on growing my AWS skills and learning Terraform and automation
 
 ###  ⬇️ Check Out My Other Projects ⬇️
 | Project | Description |
