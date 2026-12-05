@@ -1,6 +1,7 @@
 - 👀 Hi, I’m Nicole!
-- 💻 B.E. Computer Engineering (Concentration in Network Security)
-- 💼 Software Engineering - DevOps Engineer @ Disney
+- 💼 Software Engineering @ Disney
+- 💻 B.E. Computer Engineering @ Stevens Institute of Technology
+
 
 ###  ⬇️ Check Out My Other Projects ⬇️
 | Project | Description |
