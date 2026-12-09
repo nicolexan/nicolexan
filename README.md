@@ -6,6 +6,7 @@
 ###  ⬇️ Check Out My Other Projects ⬇️
 | Project | Description |
 | ----------- | ----------- |
+| [Noraebang](https://www.nicolexan.com) | Working on a MP3 web-app for purchased digital media |
 | [Earnest Gumiho](https://www.gumihollc.com) | Static website deployed to AWS Amplify, built with AI Assistance, and used client constraints to configure their DNS routing |
 | [AWS Cloud Resume Challenge](https://www.nicolexan.com) | Static website hosted on S3, Route53 as DNS, Cloudfront as CDN, secured with SSL certificate, all using IaC with Terraform. Also implemented a view counter using API Gateway, Lambda, and DynamoDB. Implemented DevOps, Developer, and Security mods |
 | [ExerQ](https://main.d3iv8nh98y2vwl.amplifyapp.com/) | AWS Amplify hosted web-app utilzing Bedrock, lambda, DynamoDB to streamline workout routines |
