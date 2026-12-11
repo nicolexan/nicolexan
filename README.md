@@ -1,5 +1,5 @@
 - 👀 Hi, I’m Nicole!
-- 💼 Software Engineering @ Disney
+- 💼 DevOps Engineering @ Disney
 - 💻 B.E. Computer Engineering @ Stevens Institute of Technology
 
 
